@@ -1,0 +1,15 @@
+{
+  "ollama_url": "http://localhost:11434",
+  "history_file": "chat_history.json",
+  "auto_save": true,
+  "save_on_exit": true,
+  "stream_response": true,
+  "theme": "system",
+  "font_size": 11,
+  "max_history_items": 100,
+  "default_search_engine": "Google",
+  "enable_web_search": false,
+  "code_highlighting": true,
+  "window_width": 1200,
+  "window_height": 800
+}
